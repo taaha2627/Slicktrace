@@ -1,0 +1,15 @@
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/.env
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/satellite_data/
+backend/sentinel1*.tif
+backend/sentinel1*.tiff
+backend/sentinel1_preview.png
+backend/detection_results/*.png
+
+backend/main.py.bak
+backend/detection_results/

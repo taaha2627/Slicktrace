@@ -1,0 +1,11 @@
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+python-dotenv==1.2.4
+httpx==0.29.0
+rasterio==1.5.2
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+matplotlib==3.11.2
+boto3==1.44.19
